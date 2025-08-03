@@ -1,0 +1,143 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Jane_Doe",
+        "profilePic": "/assets/Jane Doe.jpg"
+      },
+      "image": "/assets/mountain.jpg",
+      "caption": "Exploring the mountains! 🏔️ #adventure",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "jane_doe",
+          "comment": "Wow! Looks amazing 😍"
+        },
+        {
+          "user": "mountain_lover",
+          "comment": "I want to go there!"
+        }
+      ],
+      "timestamp": "10hrs ago"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Johnny_Depp",
+        "profilePic": "/assets/Johnny Depp.jpg"
+      },
+      "image": "/assets/coding love.jpg",
+      "caption": "All nighter #codinglub",
+      "likes": 85,
+      "comments": [
+        {
+          "user": "artfan88",
+          "comment": "Incredible talent 👏"
+        },
+        {
+          "user": "colorfreak",
+          "comment": "The colors are so vibrant!"
+        }
+      ],
+      "timestamp": "2025-07-24"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "mr_smith",
+        "profilePic": "https://randomuser.me/api/portraits/men/35.jpg"
+      },
+      "image": "/assets/Sunset flights.jpg",
+      "caption": "Flights at Sunset #airport",
+      "likes": 200,
+      "comments": [
+        {
+          "user": "chef_amy",
+          "comment": "That looks delicious!"
+        },
+        {
+          "user": "foodcravings",
+          "comment": "Where is this place??"
+        }
+      ],
+      "timestamp": "5mins ago"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "Stany_08",
+    "name": "Gratus",
+    "profilePic": "/assets/Stany.jpg",
+    "bio": "Web Developer | Coffee Lover | Fitness freak"
+  },
+  "suggestions": [
+    {
+      "id": "501",
+      "username": "North_Korea_price",
+      "profilePic": "/assets/kim.png"
+    },
+    {
+      "id": "502",
+      "username": "DOna_baddie",
+      "profilePic": "/assets/dona.jpg"
+    },
+    {
+      "id": "503",
+      "username": "jamie_09",
+      "profilePic": "/assets/jamie.jpg"
+    },
+    {
+      "id": "504",
+      "username": "trump___23",
+      "profilePic": "/assets/trump.jpg"
+    },
+    {
+      "id": "505",
+      "username": "Kim_jongun",
+      "profilePic": "/assets/kimjong.jpg"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Jane_Doe",
+        "profilePic": "/assets/Jane Doe.jpg"
+      },
+      "image": "/assets/tower (1).jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Johnny_Depp",
+        "profilePic": "/assets/Johnny Depp.jpg"
+      },
+      "image": "/assets/911.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "mr_smith",
+        "profilePic": "https://randomuser.me/api/portraits/men/35.jpg"
+      },
+      "image": "/assets/download.jpg"
+    }
+  ],
+  "following": [
+    {
+      "id": "501",
+      "username": "North_Korea_price"
+    },
+    {
+      "id": "502",
+      "username": "DOna_baddie"
+    }
+  ]
+}
